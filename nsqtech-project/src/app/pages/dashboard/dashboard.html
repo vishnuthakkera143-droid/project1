@@ -1,0 +1,60 @@
+<div class="dashboard">
+
+  <h1>Dashboard</h1>
+ <button>
+    GO TO ADMIN
+ </button>
+ </div> 
+
+  @if (loading) {
+
+    <h2>Loading data...</h2>
+
+  }
+
+  @if (!loading) {
+
+    <div class="card-container">
+
+      <div class="card">
+        <h3>Total Users</h3>
+        <p>25</p>
+      </div>
+
+      <div class="card">
+        <h3>Pending Verifications</h3>
+        <p>10</p>
+      </div>
+
+      <div class="card">
+        <h3>Approved Records</h3>
+        <p>15</p>
+      </div>
+
+    </div>
+
+    <table>
+
+      <tr>
+        <th>ID</th>
+        <th>Verification</th>
+        <th>Status</th>
+      </tr>
+
+      <tr>
+        <td>1</td>
+        <td>PAN Verification</td>
+        <td>Approved</td>
+      </tr>
+
+      <tr>
+        <td>2</td>
+        <td>Address Check</td>
+        <td>Pending</td>
+      </tr>
+
+    </table>
+
+  }
+
+</div>
